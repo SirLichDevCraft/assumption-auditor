@@ -1,0 +1,3 @@
+interface:
+  display_name: "Assumption Auditor"
+  short_description: "Find unrequested choices in AI diffs"
